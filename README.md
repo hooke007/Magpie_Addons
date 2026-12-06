@@ -49,3 +49,20 @@
 | Sharpness | 锐化强度，0 到 1 的浮点数；为 0 时关闭。 |
 | Mode | 放大模式：0 Quality 1 Perf 2 Nearest 3 Competitive |
 | Beautify | 是否启用色彩美化 |
+
+## HEQ
+
+高级EQ
+
+| Param | 说明 |
+| --- | --- |
+| Brightness | 调整感知亮度，正值变亮，负值变暗。 |
+| Contrast | 调整对比度。 |
+| Saturation | 调整饱和度；-100 为灰度。 |
+| Hue | 调整色相。 |
+| Gamma | 调整输出伽马曲线；负值提亮中间调，正值压暗中间调。 |
+| Temperature | 调整色温；负值偏冷，正值偏暖。 |
+| Channel Red | 调整红色通道强度。 |
+| Channel Green | 调整绿色通道强度。 |
+| Channel Blue | 调整蓝色通道强度。 |
+| Invert | 开启反色。 |
