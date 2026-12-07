@@ -66,3 +66,7 @@
 | Channel Green | 调整绿色通道强度。 |
 | Channel Blue | 调整蓝色通道强度。 |
 | Invert | 开启反色。 |
+
+## kSSIM_dscale
+
+缩小到目标分辨率
